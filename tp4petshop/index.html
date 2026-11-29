@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Shop - Tienda de Mascotas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Franja Superior -->
+    <div class="topbar-encabezado">
+      <p>Grandes ofertas en Comederos </p>
+      <div class="bloque-idioma-moneda">
+        <select class="select-topbar">
+          <option value="es">Español</option>
+          <option value="en">English</option>
+        </select>
+        <select class="select-topbar">
+          <option value="ars">ARS ($)</option>
+          <option value="usd">USD ($)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Header  -->
+    <header class="header-principal-petshop">
+      <div class="logotipo-empresa">
+        <img src="./img/Gato.png" alt="Logo Pet Shop" />
+        <span class="marca-texto-marron">PET</span>
+        <span class="marca-texto-claro">SHOP</span>
+      </div>
+      <nav class="menu-navegacion-principal">
+        <ul>
+          <li><i class="fas fa-paw"></i> Categorías</li>
+          <li><i class="fas fa-paw"></i> Ofertas</li>
+          <li><i class="fas fa-paw"></i> Alimentos</li>
+          <li><i class="fas fa-paw"></i> Contacto</li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Seccion Hero -->
+      <section class="seccion-hero-portada">
+        <img
+          src="./img/fondo-principal.png"
+          alt="Portada Pet Shop"
+          class="img-hero-banner"
+        />
+        <div class="cuerpo-hero-contenido">
+          <h2 class="titulo-banner-principal">Es un placer tenerte aqui!</h2>
+          <p class="bajada-banner-texto">
+            ¡Comederos en descuento!
+          </p>
+          <a href="#productos" class="btn-ver-comederos">COMEDEROS</a>
+        </div>
+      </section>
+
+      <!--Destacados -->
+      <section class="header-seccion-destacados" id="productos">
+        <img
+          src="./img/pawprint 1.png"
+          alt="Icono Patita"
+          class="img-icono-patita"
+        />
+        <h1>PRODUCTOS DESTACADOS</h1>
+        <h3>
+          Comederos - Accesorios - Comida
+        </h3>
+      </section>
+
+      <!--  Productos -->
+      <section class="contenedor-grilla-productos">
+        <article class="card-producto-item">
+          <img
+            src="./img/alimento.png"
+            alt="Comedero "
+            class="img-producto-thumb"
+          />
+          <h2>Comedero</h2>
+          <h4>$ 2500</h4>
+        </article>
+
+        <article class="card-producto-item">
+          <img
+            src="./img/carne.png"
+            alt="Juguete Interactivo"
+            class="img-producto-thumb"
+          />
+          <h2>Juguetes</h2>
+          <h4>$ 150</h4>
+        </article>
+
+        <article class="card-producto-item">
+          <img
+            src="./img/Huesos-Colores.png"
+            alt="Huesos"
+            class="img-producto-thumb"
+          />
+          <h2>Huesos juguete</h2>
+          <h4>$ 650</h4>
+        </article>
+      </section>
+
+      <!-- Contacto -->
+      <section class="bloque-formulario-contacto">
+        <h2>CONTACTANOS</h2>
+        <form class="form-consulta-cliente">
+          <input type="text" placeholder="Nombre y Apellido" required />
+          <input type="email" placeholder="Correo Electrónico" required />
+          <input type="tel" placeholder="Teléfono de Contacto" />
+          <div class="caja-botones-form">
+            <button type="reset" class="btn-resetear-form">Reset</button>
+            <button type="submit" class="btn-enviar-form">Enviar</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Novedades -->
+      <section class="seccion-newsletter-novedades">
+        <div class="titulo-newsletter-aviso">
+          <i class="fas fa-envelope"></i>
+          <span>Suscribite para mas novedades</span>
+        </div>
+        <div class="form-newsletter-caja">
+          <input
+            type="email"
+            placeholder="Ingresá tu correo"
+            class="input-newsletter-email"
+          />
+          <button type="button" class="btn-newsletter-sub">Suscribirme</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="cuerpo-footer-info">
+        <div class="lista-datos-contacto">
+          <div class="item-dato-contacto">
+            <img
+              src="./img/Icono_ubicacion.png"
+              alt="Ubicación"
+              class="img-icono-info"
+            />
+            <div>
+              <strong>Localidad</strong>
+              <p>Av. Principal 1234, La Pampa</p>
+            </div>
+          </div>
+          <div class="item-dato-contacto">
+            <img
+              src="./img/Icono_llamada.png"
+              alt="Teléfono"
+              class="img-icono-info"
+            />
+            <div>
+              <strong>Teléfono</strong>
+              <p>0800-PETSHOP</p>
+            </div>
+          </div>
+
+          <div class="item-dato-contacto">
+            <img
+              src="./img/Icono.png"
+              alt="Correo"
+              class="img-icono-info"
+            />
+            <div>
+              <strong>Correo electrónico</strong>
+              <p>petshop@correo.com</p>
+            </div>
+          </div>
+        </div>
+        <div class="logotipo-footer-petshop">
+          <img src="./img/Perro.png" alt="Logo Pet Shop Footer" />
+          <span class="texto-logo-naranja">PET</span>
+          <span class="texto-logo-blanco">SHOP</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="franja-copyright-pie">
+      <p>Copyright Pet Shop - Todos los derechos reservados</p>
+    </div>
+  </body>
+</html>

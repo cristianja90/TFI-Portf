@@ -1,0 +1,372 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: #dcdcdc;
+  color: #222222;
+}
+
+header {
+  background-color: #222222;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 35px;
+  gap: 16px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+
+header .logo > img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+header h1 {
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0px 0px 0px 15px;
+  color: #ffffff;
+}
+
+.rojo {
+  color: #f21519;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav ul li {
+  color: #ffffff;
+  transition: color 0.2s linear;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+  padding: 8px 12px;
+  font-weight: 500;
+}
+
+nav ul li:hover {
+  color: #ef1215;
+}
+
+nav ul li a::before {
+  margin-right: 8px;
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  content: "11b";
+}
+
+.cart {
+  color: #f41418;
+  font-size: 25px;
+  font-weight: 700;
+  transition: color 0.2s linear;
+  text-decoration: none;
+  padding: 5px;
+}
+
+.cart:hover {
+  color: #ffffff;
+}
+
+.hamburger {
+  display: none;
+  background: transparent;
+  border: 0px;
+  color: #f61014;
+  font-size: 25px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* Primera parte del cuerpo - Hero */
+.fondo {
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.fondo .fondodeimg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.fondo h2 {
+  position: relative;
+  z-index: 1;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 700;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  max-width: 750px;
+  margin-bottom: 25px;
+}
+
+.fondo .btn-comprar {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-comprar a {
+  display: inline-block;
+  background-color: #f21519;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 45px;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 16px;
+  transition: background-color 0.2s linear;
+}
+
+.btn-comprar a:hover {
+  background-color: #c00e12;
+}
+
+/* Productos Destacados */
+.productosDestacados {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 35px 20px;
+}
+
+.productosDestacados h2,
+.productosEstrellas h2 {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  color: #000000;
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.tarjetas {
+  background-color: #ffffff;
+  width: 265px;
+  height: auto;
+  min-height: 320px;
+  padding: 24px 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s linear;
+}
+
+.tarjetas:hover {
+  transform: translateY(-3px);
+}
+
+.tarjetas img {
+  display: block;
+  width: 130px;
+  height: 150px;
+  object-fit: contain;
+  margin: 0px auto 18px auto;
+}
+
+.precio {
+  font-size: 18px;
+  font-weight: 700;
+  color: #222222;
+  margin-bottom: 4px;
+}
+
+.cuota {
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 6px;
+}
+
+.envio {
+  font-size: 13px;
+  color: #2ecc71;
+  font-weight: 700;
+}
+
+/* Productos Estrellas */
+.productosEstrellas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  flex-direction: row;
+  padding: 20px 20px 60px 20px;
+}
+
+.tarjetasEstrellas {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tarjetasEstrellas img {
+  width: 320px;
+  height: 120px;
+  display: block;
+  object-fit: cover;
+}
+
+.tarjetasEstrellas p {
+  position: absolute;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 22px;
+  text-transform: uppercase;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  margin: 0px;
+}
+
+/* Footer */
+.footer1 {
+  background-color: #222222;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 35px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer1 .logo {
+  display: flex;
+  align-items: center;
+}
+
+.footer1 .logo > img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.footer1 h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0px 0px 0px 12px;
+  color: #ffffff;
+}
+
+.redes-sociales {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.redes-sociales h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0px;
+}
+
+.iconos-redes-flex {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.redes-sociales a {
+  color: #ffffff;
+  font-size: 20px;
+  text-decoration: none;
+  transition: color 0.2s linear;
+}
+
+.redes-sociales a:hover {
+  color: #f21519;
+}
+
+.derechos p {
+  font-size: 14px;
+  color: #cccccc;
+  margin: 0px;
+}
+
+/* Adaptable Responsivo */
+@media (max-width: 768px) {
+  header {
+    padding: 15px 20px;
+  }
+
+  header nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .fondo {
+    height: 320px;
+  }
+
+  .fondo h2 {
+    font-size: 24px;
+    margin-bottom: 18px;
+  }
+
+  .btn-comprar a {
+    padding: 12px 35px;
+    font-size: 14px;
+  }
+
+  .tarjetasEstrellas img {
+    width: 280px;
+    height: 100px;
+  }
+
+  .footer1 {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 20px;
+  }
+}

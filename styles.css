@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&amp;display=swap');
+
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  color: #1e3a5f;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h6 {
+  color: #0b2545;
+}
+
+/* Enlaces de las tarjetas  */
+.enlace-tarjeta {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Transiciones  */
+.tarjeta-proyecto, .tarjeta-habilidad {
+  transition: transform 0.25s linear, box-shadow 0.25s linear;
+}
+
+.tarjeta-proyecto:hover, .tarjeta-habilidad:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.18);
+}
+
+/* Sección divididas en 3 columnas */
+body .seccion-info-tres-col {
+  background-color: #3a4a58;
+  color: #ffffff;
+  padding: 48px 0px;
+}
+
+/* Títulos */
+body .seccion-info-tres-col h5,
+body .seccion-info-tres-col .titulo-columna {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+body .seccion-info-tres-col p,
+body .seccion-info-tres-col .texto-sobre-mi {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+/* Redes sociales */
+.icono-red-circulo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  font-size: 24px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background-color: #ffffff;
+  color: #0d6efd;
+  text-decoration: none;
+  transition: background-color 0.3s linear, color 0.3s linear, transform 0.3s linear;
+}
+
+.icono-red-circulo:hover {
+  background-color: #0d6efd;
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+body footer.footer-sitio {
+  background-color: #212529;
+  color: #ffffff;
+  border-top: 3px solid #0d6efd;
+  padding: 24px 0px;
+}
+
+body footer.footer-sitio p {
+  color: #ffffff;
+  margin-bottom: 0px;
+  font-size: 15px;
+}
+
+```

@@ -1,0 +1,470 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&amp;display=swap");
+* {
+  margin: 0px;
+  padding: 0px;
+
+  font-family: "Quicksand", "Arial", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: #ffffff;
+  color: #2b2b2b;
+
+  .topbar-encabezado {
+    font-size: 11px;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    background-color: #1a1a1a;
+    color: #ffffff;
+  }
+  .bloque-idioma-moneda {
+    display: flex;
+    gap: 12px;
+  }
+}
+img {
+  max-width: 100%;
+}
+.logotipo-empresa {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.logotipo-empresa img {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.select-topbar {
+  background-color: transparent;
+  color: #ffffff;
+  border: 0px;
+  font-size: 12px;
+  font-family: "Quicksand", sans-serif;
+  cursor: pointer;
+}
+.select-topbar option {
+  color: #000000;
+}
+.header-principal-petshop {
+  background-color: #e67e22;
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.marca-texto-marron {
+  color: #2c1d11;
+  font-size: 26px;
+  font-weight: 700;
+}
+.marca-texto-claro {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+}
+.menu-navegacion-principal ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  list-style: none;
+}
+.menu-navegacion-principal ul li {
+  color: #ffffff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.2s linear;
+}
+.menu-navegacion-principal ul li:hover {
+  color: #2c1d11;
+}
+.seccion-hero-portada {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+.img-hero-banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.cuerpo-hero-contenido {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  width: 90%;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 18px;
+  border-radius: 8px;
+
+  gap: 14px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+.titulo-banner-principal {
+  margin: 0px;
+  color: #2c1d11;
+  font-size: 22px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+.bajada-banner-texto {
+  color: #2c1d11;
+  font-size: 15px;
+  font-weight: 400;
+  margin: 0px;
+}
+.btn-ver-comederos {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s linear;
+  background-color: #e67e22;
+}
+.btn-ver-comederos:hover {
+  background-color: #2c1d11;
+  color: #ffffff;
+}
+.header-seccion-destacados {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 45px 0px 25px 0px;
+}
+.img-icono-patita {
+  height: 40px;
+  width: auto;
+  margin-bottom: 12px;
+}
+.header-seccion-destacados h1 {
+  color: #2c1d11;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0px;
+}
+.header-seccion-destacados h3 {
+  font-weight: 400;
+  margin-top: 8px;
+  color: #7f8c8d;
+  font-size: 14px;
+}
+.contenedor-grilla-productos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 0px 25px;
+  margin-bottom: 55px;
+  gap: 24px;
+}
+.card-producto-item {
+  width: 100%;
+  max-width: 320px;
+
+  border-radius: 8px;
+  padding: 25px 18px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.05);
+  transition:
+    background-color 0.2s linear,
+    transform 0.2s linear;
+  background-color: #fdfbf7;
+  border: 1px solid #f0e6d2;
+}
+.card-producto-item:hover {
+  background-color: #fcefdc;
+  transform: translateY(-3px);
+}
+.card-producto-item:hover h2 {
+  color: #e67e22;
+}
+.img-producto-thumb {
+  height: 140px;
+  width: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+.card-producto-item h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c1d11;
+}
+.card-producto-item h4 {
+  color: #e67e22;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0px;
+}
+.bloque-formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50px;
+}
+.bloque-formulario-contacto h2 {
+  color: #2c1d11;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.form-consulta-cliente {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0px 24px;
+}
+.form-consulta-cliente input {
+  width: 100%;
+  background-color: #2c1d11;
+  border: 0px;
+  border-radius: 20px;
+  padding: 14px 22px;
+  color: #ffffff;
+  font-size: 13px;
+  outline: none;
+}
+.form-consulta-cliente input::placeholder {
+  font-weight: 400;
+  font-size: 12px;
+  color: #d0d0d0;
+}
+.caja-botones-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 14px;
+}
+.btn-resetear-form,
+.btn-enviar-form {
+  border: 0px;
+  border-radius: 25px;
+  color: #ffffff;
+  width: 110px;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s linear;
+}
+.btn-resetear-form {
+  background-color: #7f8c8d;
+}
+.btn-resetear-form:hover {
+  background-color: #626d6e;
+}
+.btn-enviar-form {
+  background-color: #e67e22;
+}
+.btn-enviar-form:hover {
+  background-color: #2c1d11;
+  color: #e67e22;
+}
+.seccion-newsletter-novedades {
+  background-color: #e67e22;
+  color: #ffffff;
+  padding: 24px 18px;
+  display: flex;
+  gap: 18px;
+  flex-direction: column;
+  align-items: center;
+}
+.titulo-newsletter-aviso {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 18px;
+  gap: 12px;
+}
+.form-newsletter-caja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+}
+.input-newsletter-email {
+  border: 0px;
+  border-radius: 15px;
+  padding: 13px 18px;
+  font-size: 13px;
+  width: 100%;
+  max-width: 300px;
+  outline: none;
+}
+.btn-newsletter-sub {
+  border: 0px;
+  border-radius: 15px;
+  background-color: #2c1d11;
+  color: #ffffff;
+  padding: 13px 22px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.2s linear,
+    color 0.2s linear;
+}
+.btn-newsletter-sub:hover {
+  background-color: #ffffff;
+  color: #2c1d11;
+}
+footer {
+  background-color: #2c1d11;
+  color: #ffffff;
+}
+.cuerpo-footer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: center;
+}
+.lista-datos-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+.item-dato-contacto {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.item-dato-contacto strong {
+  font-size: 16px;
+  display: block;
+}
+.item-dato-contacto p {
+  font-size: 13px;
+
+  margin: 0px;
+  color: #bdc3c7;
+}
+.img-icono-info {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+.logotipo-footer-petshop {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+.logotipo-footer-petshop img {
+  height: 24px;
+  width: auto;
+}
+.texto-logo-naranja {
+  color: #e67e22;
+}
+.texto-logo-blanco {
+  color: #ffffff;
+}
+.franja-copyright-pie {
+  text-align: center;
+  font-size: 11px;
+
+  padding: 14px;
+  width: 100%;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+@media (min-width: 768px) {
+  .topbar-encabezado {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 45px;
+  }
+  .header-principal-petshop {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 18px 45px;
+  }
+  .menu-navegacion-principal ul {
+    flex-direction: row;
+    gap: 28px;
+  }
+  .seccion-hero-portada {
+    height: 480px;
+  }
+  .cuerpo-hero-contenido {
+    left: auto;
+    right: 8%;
+    transform: translateY(-50%);
+    width: 380px;
+    padding: 24px;
+    gap: 16px;
+  }
+
+  .titulo-banner-principal {
+    font-size: 26px;
+  }
+  .header-seccion-destacados h1 {
+    font-size: 34px;
+  }
+  .contenedor-grilla-productos {
+    flex-direction: row;
+    justify-content: center;
+    gap: 35px;
+    padding: 0px 70px;
+  }
+  .card-producto-item {
+    flex: 1;
+  }
+
+  .seccion-newsletter-novedades {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 18px 45px;
+  }
+  .form-newsletter-caja {
+    flex-direction: row;
+    width: auto;
+    gap: 14px;
+  }
+
+  .input-newsletter-email {
+    width: 280px;
+  }
+  .cuerpo-footer-info {
+    flex-direction: row;
+
+    align-items: center;
+    padding: 0px 45px;
+    justify-content: space-between;
+  }
+
+  .lista-datos-contacto {
+    width: auto;
+    flex-direction: row;
+    gap: 40px;
+  }
+}
