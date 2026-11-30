@@ -1,0 +1,49 @@
+body {
+  font-family: "Roboto", Times, serif;
+  font-style: normal;
+}
+.header-perfil {
+  text-align: center;
+}
+
+.titulo-cv {
+  background-color: #d2d5d8;
+  font-family: "Roboto", Times, serif;
+  font-weight: 700;
+  color: #004b6e;
+  font-style: normal;
+}
+.subtitulo-bloque {
+  background-color: #d0d3d6;
+  font-family: "Roboto", Times, serif;
+  color: #004b6e;
+  font-size: 21px;
+  font-style: normal;
+}
+
+.img-avatar {
+  width: auto;
+  height: 155px;
+}
+.items-sin-vineta li,
+.subitems-lista li {
+  list-style-type: none;
+}
+.dato-destacado {
+  font-style: italic;
+}
+.footer-contacto {
+  text-align: center;
+  background-color: #004b6e;
+}
+.telefono-pie {
+  font-size: 20px;
+  font-weight: bold;
+  font-style: normal;
+  line-height: 85%;
+  color: #ffffff;
+}
+.icono-social {
+  width: 18px;
+  height: 18px;
+}
